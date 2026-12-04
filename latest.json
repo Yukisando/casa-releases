@@ -1,0 +1,8 @@
+{
+  "build": 96,
+  "version": "0.1.0",
+  "sha256": "cda5280da0717fb7dcb5b03d1513fdf3b3ac0a5dd7d65f29f9b5d4f80134b1db",
+  "size": 4290540,
+  "notes": "Widget picker by app with search and shortcut screens; fast return home\n\n- Widgets are grouped by app (tap to open), with a search box; a fast fling\n  at the top of the list no longer closes the sheet.\n- Apps' shortcut screens (WhatsApp chat, Contacts direct dial, Maps\n  directions) are listed with the widgets: they were never found before\n  because they are not widgets.\n- \"Add to home screen\" from another app now brings Casa up instead of\n  leaving the stock launcher showing.\n- Coming home after the phone killed Casa: no splash screen, and icons come\n  from a disk cache at once.",
+  "commit": "1365f98"
+}
