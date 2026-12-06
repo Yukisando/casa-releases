@@ -1,0 +1,8 @@
+{
+  "build": 101,
+  "version": "0.1.0",
+  "sha256": "0b622dd10765ab1bf8f50b65c95f947b5389776ef939882ab70e018113d8e31d",
+  "size": 4345216,
+  "notes": "Merge branch 'lock-photos-order-scene-fix'",
+  "commit": "0be3419"
+}
