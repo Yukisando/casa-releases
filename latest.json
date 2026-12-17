@@ -1,0 +1,8 @@
+{
+  "build": 126,
+  "version": "0.1.0",
+  "sha256": "d8b2bb2b2d960f153b02126a2a849ff65da9fa72b565507a7e6f1586b72387ca",
+  "size": 5662038,
+  "notes": "Weather without Home Assistant: the phone's rough location and Open-Meteo; Lanterns by day draws no string lines, only the lanterns",
+  "commit": "33847f4"
+}
