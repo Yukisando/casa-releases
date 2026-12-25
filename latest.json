@@ -1,0 +1,8 @@
+{
+  "build": 141,
+  "version": "0.1.0",
+  "sha256": "de1651295f4b324ef91469a2e9edb70c499700c20b8ba0d03f6792b68e29f293",
+  "size": 6839842,
+  "notes": "Casa gestures come back by themselves after an update: a pause between switching the service off and on, which Android could miss",
+  "commit": "a033b8e"
+}
